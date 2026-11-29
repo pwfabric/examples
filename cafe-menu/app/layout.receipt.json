@@ -14,6 +14,58 @@
       },
       "children": [
         {
+          "id": "cafe-nav",
+          "type": "navbar",
+          "props": {
+            "logoText": "{{t('shell.name')}}",
+            "logoSrc": "pwpack/media/logo.svg",
+            "links": [
+              {
+                "label": "{{t('nav.menu')}}",
+                "href": "/menu",
+                "icon": "utensils"
+              },
+              {
+                "label": "{{t('nav.visit')}}",
+                "href": "/visit",
+                "icon": "map-pin"
+              }
+            ],
+            "activeHref": "{{state.section == 'menu' ? '/menu' : (state.section == 'visit' ? '/visit' : '')}}",
+            "contentMaxWidth": "var(--pw-layout-container-max-width, 1280px)"
+          },
+          "style": {
+            "position": "sticky",
+            "top": "0",
+            "zIndex": "var(--pw-z-sticky, var(--pw-z-nav))",
+            "--pw-navbar-padding-inline": "max(16px, var(--pw-layout-surface-padding, 24px))"
+          },
+          "layout": {
+            "widthScope": {
+              "xs": "viewport"
+            },
+            "showOn": [
+              "md",
+              "lg",
+              "xl",
+              "2xl"
+            ]
+          },
+          "children": [
+            {
+              "id": "cafe-nav-lang",
+              "type": "language-switch",
+              "props": {
+                "labels": {
+                  "en-GB": "EN",
+                  "tr": "TR"
+                },
+                "separator": "rule"
+              }
+            }
+          ]
+        },
+        {
           "id": "cafe-brand",
           "type": "container",
           "props": {
@@ -76,7 +128,15 @@
                 "flex": "0 0 auto"
               }
             }
-          ]
+          ],
+          "layout": {
+            "hideOn": [
+              "md",
+              "lg",
+              "xl",
+              "2xl"
+            ]
+          }
         },
         {
           "id": "cafe-content",
@@ -161,14 +221,20 @@
           "layout": {
             "widthScope": {
               "xs": "viewport"
-            }
+            },
+            "hideOn": [
+              "md",
+              "lg",
+              "xl",
+              "2xl"
+            ]
           }
         }
       ]
     }
   ],
   "knowledge": {
-    "purpose": "The café's one shell, written once: its mark and name with the language choice, the page in the middle, the colour-scheme choice and the address line, and the bottom bar (Menu, Visit) that marks the page in view.",
+    "purpose": "The café’s one shell, written once: on a phone its mark and name with the language choice and the bottom bar (Menu, Visit) that marks the page in view; from md up a top bar with the same mark, links and language choice instead. Between them the page, the colour-scheme choice and the address line.",
     "patternsExercised": [
       "shell-bottombar-flow"
     ]

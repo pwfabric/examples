@@ -94,14 +94,14 @@
     },
     {
       "path": "media/cafe-front.svg",
-      "hash": "sha256:72b7c31d06bcdd3847906d95312575a849673c68acde2a04101452fcf0ea36dd",
+      "hash": "sha256:8b2c5799da007e1eb605fd924bc80b602fe5179a3337dc81852694bc38024613",
       "source": "provided",
       "createdAt": "2026-11-17T12:00:00.000Z",
       "license": "Apache-2.0"
     },
     {
       "path": "media/map.svg",
-      "hash": "sha256:08df3fd6a4b88bdcd0fa2abc508ed53d37458a70ce774f174791ceb275cb7770",
+      "hash": "sha256:43955c8568163bdcc19e7111877d82a5af34b1621b0e705099ac62d977a4fe92",
       "source": "provided",
       "createdAt": "2026-11-17T12:00:00.000Z",
       "license": "Apache-2.0"
