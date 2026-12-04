@@ -3,7 +3,7 @@
   "version": "1.3.0",
   "formatVersion": "1.0",
   "engines": {
-    "pwfabric": ">=3.9.0 <4"
+    "pwfabric": ">=3.12.0 <4"
   },
   "requires": [
     {
@@ -31,13 +31,13 @@
   "packs": [
     {
       "id": "@pwpack/foundation",
-      "version": "3.2.0",
-      "hash": "sha256:ea8e21b9665ee49bddbd64892635f67f0fec602d8d30dd4a6d2a29d6c70f0c3f"
+      "version": "3.6.0",
+      "hash": "sha256:ac52102d02bd0d31d1ca383bfe0045fa436893f4789f3d0b1cb35b6524f19431"
     },
     {
       "id": "@pwpack/widgets",
-      "version": "3.0.1",
-      "hash": "sha256:86efd95a28a95ba052244508c57dbf759d2a63dbb9088eddb6dcc7bdedddbfc5"
+      "version": "3.0.4",
+      "hash": "sha256:fde5121fded991e0f2b97d406f33187aea26d95fb2dff1a1404b6be8a67e66bf"
     }
   ]
 }

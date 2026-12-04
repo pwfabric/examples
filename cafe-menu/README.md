@@ -22,7 +22,7 @@ pounds, and every picture has its own description; each word field has its Turki
 menu; nobody writes it through the app (`app/definitions/auth.json`).
 
 ```sh
-pwf add ../foundation-3.2.0.pwpack
+pwf add ../foundation-3.6.0.pwpack
 pwf dev
 ```
 
