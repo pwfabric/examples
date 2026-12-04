@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       # The pack releases the examples pin (pwfabric/packs release tags).
-      PACKS: foundation@3.5.0 widgets@3.0.3
+      PACKS: foundation@3.6.0 widgets@3.0.4
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:

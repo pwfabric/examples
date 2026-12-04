@@ -31,13 +31,13 @@
   "packs": [
     {
       "id": "@pwpack/foundation",
-      "version": "3.5.0",
-      "hash": "sha256:6cc8f802d0dbe8e6de09e994ae6a4af287a6c347acedeb01ecc91a998250dc6c"
+      "version": "3.6.0",
+      "hash": "sha256:ac52102d02bd0d31d1ca383bfe0045fa436893f4789f3d0b1cb35b6524f19431"
     },
     {
       "id": "@pwpack/widgets",
-      "version": "3.0.3",
-      "hash": "sha256:f3d176fb009d7b15029f97f6b37f49b568d49f45fcb3fdd92bf8a05b383ef30c"
+      "version": "3.0.4",
+      "hash": "sha256:fde5121fded991e0f2b97d406f33187aea26d95fb2dff1a1404b6be8a67e66bf"
     }
   ]
 }
